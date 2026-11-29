@@ -137,7 +137,7 @@
     "PACK_NAME": {
       "description": "Sticker pack name",
       "required": false,
-      "value": "EW,R HASAN"
+      "value": "𝗕𝗛- 𝗛𝗔𝗦𝗔𝗡 𝗫 -𝗠𝗗"
     },
     "PREFIX": {
       "description": "Your Bot Prefix (default: .) You can put your own custom prefix",
