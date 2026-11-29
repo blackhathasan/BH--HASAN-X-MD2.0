@@ -2,13 +2,14 @@
 {
   "name": "bh-hasan-x-md",
   "version": "2.0.0",
-  "description": "BH-HASAN X-MD WhatsApp Bot",
+  "description": "BH HASAN X MD WhatsApp Bot",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
     "start": "node index.js"
   },
   "engines": {
-    "node": ">=20"
-  }
+    "node": "20.x"
+  },
+  "dependencies": {}
 }
