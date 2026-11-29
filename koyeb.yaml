@@ -1,6 +1,6 @@
-name: khan-md
+name: HasaN MahmuD
 services:
-  - name: khan-md-service
+  - name: 𝗕𝗛- 𝗛𝗔𝗦𝗔𝗡 𝗫 -𝗠𝗗-service
     type: web
     ports:
       - 5000
