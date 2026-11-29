@@ -48,4 +48,4 @@ TIME_ZONE: process.env.TIME_ZONE || "Asia/Karachi", // Enter yours else leave bl
 
 let file = require.resolve(__filename); 
 fs.watchFile(file, () => { fs.unwatchFile(file); console.log(`Update '${__filename}'`); delete require.cache[file]; require(file); });
-//KHAN MD; 🔥💸💀
+//𝗕𝗛- 𝗛𝗔𝗦𝗔𝗡 𝗫 -𝗠𝗗; 🔥💸💀
